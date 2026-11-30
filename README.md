@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Krishna Pal
+# 👋 Hi, I'm KRISHNA PAL
 
 ### 💻 Aspiring Software Developer | 🤖 AI/ML Enthusiast
 
@@ -15,8 +15,8 @@
 
 - 🎓 Computer Science student at Smt. K.G. Mittal College
 - 🔭 Currently working on **Smart Khata AI**
-- 🌱 Learning **Data Science, AI/ML & Generative AI**
-- 💻 Interested in **Software Development and Full-Stack Web Development**
+- 🌱 Learning **Data Science, AI/ML, Generative AI & Deep Learning**
+- 💻 Interested in **Software Development, Full-Stack Web Development and AI/ML Project Development**
 - 🤝 Open to collaborating on **Web Development & AI/ML projects**
 - ⚡ I love turning ideas into real-world applications
 
