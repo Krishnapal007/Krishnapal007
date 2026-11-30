@@ -85,13 +85,13 @@ A system designed to manage books and library records.
 
 ---
 
-## 📈 Contribution Graph
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Krishnapal007&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true" width="100%" />
-</div>
+![GitHub Snake Animation](https://raw.githubusercontent.com/Krishnapal007/Krishnapal007/output/github-contribution-grid-snake.svg)
 
+</div>
 ---
 
 ## 🌐 Connect With Me
