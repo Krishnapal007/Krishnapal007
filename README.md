@@ -85,13 +85,15 @@ A system designed to manage books and library records.
 
 ---
 
+
 ## 🐍 Contribution Snake
 
 <div align="center">
 
-![GitHub Snake Animation](https://raw.githubusercontent.com/Krishnapal007/Krishnapal007/output/github-contribution-grid-snake.svg)
+![Snake animation](https://raw.githubusercontent.com/Krishnapal007/Krishnapal007/output/github-contribution-grid-snake.svg)
 
 </div>
+
 ---
 
 ## 🌐 Connect With Me
